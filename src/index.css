@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --text-scale: 100%;
+  }
+
+  body {
+    font-family: 'Lexend', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  /* Accessible focus indicators mandated by Prairie Clarity design */
+  *:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 2px #ffffff, 0 0 0 5px #0F385A !important;
+  }
+}
+
+/* High Contrast mode */
+.high-contrast {
+  background-color: #000000 !important;
+  color: #ffffff !important;
+}
+
+.high-contrast .bg-surface,
+.high-contrast .bg-surface-container-lowest,
+.high-contrast .bg-white {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
+}
+
+.high-contrast .text-on-surface,
+.high-contrast .text-on-surface-variant {
+  color: #ffffff !important;
+}
+
+.high-contrast .bg-secondary {
+  background-color: #002244 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.high-contrast .border-slate-200,
+.high-contrast .border-gray-200 {
+  border-color: #ffffff !important;
+}
+
+/* Custom scrollbars for accessible touch & smooth tracking */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+::-webkit-scrollbar-thumb {
+  background: #94A3B8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #64748B;
+}

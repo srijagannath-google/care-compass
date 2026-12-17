@@ -1,0 +1,821 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface-container-lowest": "#ffffff",
+        "inverse-on-surface": "#eef0ff",
+        "on-surface": "#131b2e",
+        "secondary": "#3e6185",
+        "on-tertiary-fixed": "#001f29",
+        "on-primary-fixed-variant": "#6e3900",
+        "surface-variant": "#dae2fd",
+        "error": "#ba1a1a",
+        "outline-variant": "#dbc2b0",
+        "primary": "#8d4b00",
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "on-primary": "#ffffff",
+        "primary-container": "#b15f00",
+        "surface-bright": "#faf8ff",
+        "surface-container-highest": "#dae2fd",
+        "on-primary-container": "#fffbff",
+        "primary-fixed-dim": "#ffb77d",
+        "inverse-primary": "#ffb77d",
+        "on-error": "#ffffff",
+        "secondary-container": "#b2d5ff",
+        "tertiary": "#00647e",
+        "tertiary-fixed": "#b9eaff",
+        "surface-container-low": "#f2f3ff",
+        "surface": "#faf8ff",
+        "on-tertiary-fixed-variant": "#004d62",
+        "error-container": "#ffdad6",
+        "surface-tint": "#904d00",
+        "on-secondary-fixed-variant": "#24496c",
+        "on-primary-fixed": "#2f1500",
+        "tertiary-container": "#227e9a",
+        "on-surface-variant": "#554336",
+        "on-secondary-container": "#395c80",
+        "on-secondary-fixed": "#001d35",
+        "on-background": "#131b2e",
+        "secondary-fixed": "#d0e4ff",
+        "on-error-container": "#93000a",
+        "surface-container-high": "#e2e7ff",
+        "primary-fixed": "#ffdcc3",
+        "surface-dim": "#d2d9f4",
+        "inverse-surface": "#283044",
+        "on-tertiary-container": "#fafdff",
+        "surface-container": "#eaedff",
+        "outline": "#887364",
+        "background": "#faf8ff",
+        "secondary-fixed-dim": "#a7caf3",
+        "tertiary-fixed-dim": "#81d1f0"
+      },
+      "borderRadius": {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter-lg": "2rem",
+        "margin-md": "2rem",
+        "margin": "1.5rem",
+        "margin-lg": "3.5rem",
+        "space-md": "1.25rem",
+        "space-xs": "0.375rem",
+        "space-2xl": "4.5rem",
+        "space-xl": "3rem",
+        "space-sm": "0.75rem",
+        "margin-sm": "1rem",
+        "gutter": "1.5rem",
+        "space-lg": "2rem",
+        "gutter-sm": "1rem"
+      },
+      "fontFamily": {
+        "label-lg": ["Lexend"],
+        "body-lg": ["Lexend"],
+        "body-md": ["Lexend"],
+        "body-xl": ["Lexend"],
+        "label-md": ["Lexend"],
+        "headline-sm": ["Lexend"],
+        "headline-md": ["Lexend"],
+        "headline-lg-mobile": ["Lexend"],
+        "headline-xl": ["Lexend"],
+        "headline-lg": ["Lexend"],
+        "body-sm": ["Lexend"],
+        "headline-xl-mobile": ["Lexend"],
+        "label-sm": ["Lexend"]
+      },
+      "fontSize": {
+        "label-lg": ["1.125rem", {"lineHeight": "1.6rem", "letterSpacing": "0.02em", "fontWeight": "600"}],
+        "body-lg": ["1.125rem", {"lineHeight": "1.8rem", "letterSpacing": "0.01em", "fontWeight": "400"}],
+        "body-md": ["1rem", {"lineHeight": "1.6rem", "letterSpacing": "0.015em", "fontWeight": "400"}],
+        "body-xl": ["1.25rem", {"lineHeight": "2rem", "letterSpacing": "0.01em", "fontWeight": "400"}],
+        "label-md": ["1rem", {"lineHeight": "1.5rem", "letterSpacing": "0.02em", "fontWeight": "600"}],
+        "headline-sm": ["1.375rem", {"lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "600"}],
+        "headline-md": ["1.75rem", {"lineHeight": "2.4rem", "letterSpacing": "0em", "fontWeight": "600"}],
+        "headline-lg-mobile": ["1.75rem", {"lineHeight": "2.25rem", "letterSpacing": "0em", "fontWeight": "600"}],
+        "headline-xl": ["2.75rem", {"lineHeight": "3.5rem", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "headline-lg": ["2.25rem", {"lineHeight": "3rem", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-sm": ["0.875rem", {"lineHeight": "1.4rem", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "headline-xl-mobile": ["2rem", {"lineHeight": "2.6rem", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+        "label-sm": ["0.875rem", {"lineHeight": "1.25rem", "letterSpacing": "0.03em", "fontWeight": "600"}]
+      }
+    }
+  }
+}</script></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.06)]"><div class="bg-secondary text-on-secondary px-6 lg:px-12 py-1.5"><div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4 font-body-sm text-body-sm"><div class="flex items-center gap-space-sm"><span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-surface-container-lowest text-secondary font-bold text-[10px]">IL</span><span class="">An official State of Illinois government application</span></div><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs font-label-sm text-label-sm"><span class="text-secondary-fixed">Senior HelpLine 24/7:</span><a class="font-bold underline text-on-secondary hover:text-secondary-fixed transition-colors" href="tel:18002528966">1-800-252-8966</a></div><div class="h-3 w-px bg-on-secondary/30 hidden sm:block"></div><div class="flex items-center gap-space-xs"><button aria-label="Standard Text" class="hover:text-secondary-fixed transition-colors" type="button">A-</button><span class="">/</span><button aria-label="Enlarge Text" class="hover:text-secondary-fixed transition-colors font-bold" type="button">A+</button></div><div class="h-3 w-px bg-on-secondary/30 hidden sm:block"></div><button class="flex items-center gap-1 hover:text-secondary-fixed transition-colors" type="button"><span class="material-symbols-outlined text-sm leading-none">contrast</span><span class="">High Contrast</span></button><div class="h-3 w-px bg-on-secondary/30 hidden sm:block"></div><div class="flex items-center gap-2"><span class="font-label-sm text-label-sm hover:underline cursor-pointer">EN</span><span class="">•</span><span class="font-label-sm text-label-sm hover:underline cursor-pointer text-on-secondary/80">ES</span><span class="">•</span><span class="font-label-sm text-label-sm hover:underline cursor-pointer text-on-secondary/80">PL</span></div></div></div></div><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><img alt="State of Illinois COMPASS Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8xij0tJuBCSQyZCDYPRLU7ADLTdEMm0_1IS41PjqcjcOaNIfS07kBmpoyccbwCHsHlASvO3fmtYCrO3in_J_AYik4QnI9Ic2ibsA9Zy7kmVuRHBcD4lZiIp4ha2pZXNBB3LE-EQMhO7kEXefR61Y00q0wy5h9MrX3gdGcdZzjYENroVyvTBE_FKpKBSi4edsARyX_C1xPjDAJrSunHUrXSRTpLPkzdjoEvOu_EA8"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">State of Illinois | Department on Aging</span><span class="font-headline-sm text-headline-sm font-bold text-on-surface leading-tight">COMPASS Portal</span></div></div><div class="flex items-center gap-space-md"><button aria-label="View alerts and notifications" class="relative p-2 rounded-full hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-secondary">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-primary rounded-full"></span></button><div class="hidden md:flex items-center gap-space-sm pl-2"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkVM37IwCWbH9RF2IAibdNncXkhFFDOXGg3DnsfIZLar0OWdvsrRqcBd9EUczdp8GVOgsnm1LtIG2aG_kRt4OKdI4_X8cJuL91zwE1fs4yTI2I4FMQFVwHvkurlmi8gahyACouEfbgUxW3xQeJdTXUHwimZZjLOPGWS25vmMJNlpmKc7Y5kK4VqTz7S_D9gH2EtbKr4YDvLz78RTk0OQgEVwciXU8axMa1evR2jog"><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-none">Patricia Williams</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Senior Services Coord • Springfield</span></div></div><a class="font-label-sm text-label-sm text-secondary hover:text-on-surface px-3 py-1.5 rounded-full hover:bg-surface-container transition-colors" data-path="login" href="#">Sign Out / IL.gov ID</a></div></div><div class="bg-surface-container-low"><div class="max-w-7xl mx-auto px-6 lg:px-12"><nav class="flex items-center gap-2 py-2 overflow-x-auto scrollbar-none" data-active-classes="bg-primary-container text-on-primary-container font-label-md text-label-md rounded-full shadow-sm"><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="caregiver-hub-and-respite" href="#">Caregiver Hub &amp; Respite</a><a aria-current="page" class="px-4 py-2 transition-all whitespace-nowrap bg-primary-container text-on-primary-container font-label-md text-label-md rounded-full shadow-sm" data-path="senior-citizen-benefits" href="#">Senior Citizen Benefits</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="veterans-aid" href="#">Veterans Aid</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="provider-alignment" href="#">Provider Alignment</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="agency-staff-case-mgmt" href="#">Agency Staff Case Mgmt</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="resources-and-statutes-act-4509" href="#">Resources &amp; Statutes (Act 4509)</a></nav></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-200px)]"><div class="flex flex-col w-full"><!-- Statutary Assurance Banner -->
+<section class="w-full bg-secondary-container/30 py-space-sm px-6 lg:px-12 border-b border-surface-container-highest">
+  <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-space-sm text-center sm:text-left">
+    <div class="flex items-center gap-space-sm">
+      <span class="material-symbols-outlined text-secondary text-xl">verified_user</span>
+      <span class="font-label-md text-label-md text-on-secondary-container">Illinois Act 4509 Senior Independence &amp; Dignity Portal</span>
+    </div>
+    <div class="flex items-center gap-space-md">
+      <span class="inline-flex items-center gap-1 font-label-sm text-label-sm text-tertiary">
+        <span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+        Database Connected
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- Simplified Hero Section -->
+<section class="w-full bg-surface-container-low px-6 lg:px-12 py-space-xl">
+  <div class="max-w-4xl mx-auto text-center flex flex-col items-center gap-space-md">
+    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-highest text-secondary font-label-sm text-label-sm">
+      <span class="material-symbols-outlined text-base text-primary">volunteer_activism</span>
+      State of Illinois Department on Aging • Senior Citizen Services
+    </div>
+    <h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">
+      Welcome to Your Senior Benefits
+    </h1>
+    <p class="font-body-xl text-body-xl text-on-surface-variant max-w-2xl">
+      Easily review active state assistance, discover local community meal sites, or speak directly with our friendly advocates.
+    </p>
+    <div class="flex flex-wrap items-center justify-center gap-space-md pt-space-xs">
+      <button class="px-8 py-4 bg-primary text-on-primary rounded-full font-label-lg text-label-lg shadow-md hover:bg-primary-container transition-all flex items-center gap-2 min-h-[56px]" type="button">
+        <span class="material-symbols-outlined">check_circle</span>
+        <span class="">Check My Benefits</span>
+      </button>
+      <a class="px-6 py-4 bg-surface-container-lowest text-on-surface border border-outline-variant hover:bg-surface-container rounded-full font-label-lg text-label-lg shadow-sm transition-all flex items-center gap-2 min-h-[56px]" href="tel:18002528966">
+        <span class="material-symbols-outlined text-primary">phone_in_talk</span>
+        <span class="">Senior HelpLine: 1-800-252-8966</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- Consolidated 3-Column Core State Benefit Overview -->
+<section class="w-full bg-surface px-6 lg:px-12 py-space-xl">
+  <div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-space-sm">
+      <div>
+        <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Confidential Citizen Record</span>
+        <h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Your Active Benefits Overview</h2>
+      </div>
+      <span class="font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low px-4 py-2 rounded-full w-fit">
+        Updated Today • Sangamon County
+      </span>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+      <!-- Benefit 1: In-Home Aide Care -->
+      <div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm border border-surface-container-high flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-space-sm">
+            <span class="w-10 h-10 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed">
+              <span class="material-symbols-outlined text-xl">home_health</span>
+            </span>
+            <span class="inline-flex items-center gap-1 text-on-tertiary-container bg-tertiary-container/20 px-3 py-1 rounded-full font-label-sm text-label-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-tertiary"></span>
+              Active
+            </span>
+          </div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">In-Home Aide Care</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">Community Care Program (CCP)</p>
+          <div class="bg-surface-container-low p-space-sm rounded-DEFAULT mb-space-md">
+            <p class="font-label-sm text-label-sm text-on-surface font-semibold">18 Hours / Week Approved</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Sangamon County Care Partners</p>
+          </div>
+        </div>
+        <button class="w-full py-3 bg-surface-container-high hover:bg-surface-container-highest text-on-surface rounded-full font-label-md text-label-md transition-colors min-h-[48px]" type="button">
+          View Schedule
+        </button>
+      </div>
+
+      <!-- Benefit 2: Transit & License Discount -->
+      <div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm border border-surface-container-high flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-space-sm">
+            <span class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed">
+              <span class="material-symbols-outlined text-xl">directions_bus</span>
+            </span>
+            <span class="inline-flex items-center gap-1 text-on-primary-fixed-variant bg-primary-fixed-dim/30 px-3 py-1 rounded-full font-label-sm text-label-sm font-semibold">
+              <span class="material-symbols-outlined text-sm text-primary">verified</span>
+              Approved
+            </span>
+          </div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Transit &amp; License Pass</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">Benefit Access Program (BAA)</p>
+          <div class="bg-surface-container-low p-space-sm rounded-DEFAULT mb-space-md">
+            <p class="font-label-sm text-label-sm text-on-surface font-semibold">$24 Plate Fee &amp; Free Transit</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Card #IL-8849204 • Valid 2026</p>
+          </div>
+        </div>
+        <button class="w-full py-3 bg-surface-container-high hover:bg-surface-container-highest text-on-surface rounded-full font-label-md text-label-md transition-colors min-h-[48px]" type="button">
+          Download Card
+        </button>
+      </div>
+
+      <!-- Benefit 3: Prairie Meals on Wheels -->
+      <div class="bg-surface-container-lowest rounded-lg p-space-lg shadow-sm border border-surface-container-high flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-space-sm">
+            <span class="w-10 h-10 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed">
+              <span class="material-symbols-outlined text-xl">restaurant</span>
+            </span>
+            <span class="inline-flex items-center gap-1 text-secondary bg-secondary-container/40 px-3 py-1 rounded-full font-label-sm text-label-sm font-semibold">
+              <span class="w-2 h-2 rounded-full bg-secondary"></span>
+              Active
+            </span>
+          </div>
+          <h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Meals on Wheels</h3>
+          <p class="font-body-md text-body-md text-on-surface-variant mb-space-md">Senior Nutrition Program</p>
+          <div class="bg-surface-container-low p-space-sm rounded-DEFAULT mb-space-md">
+            <p class="font-label-sm text-label-sm text-on-surface font-semibold">Mon – Fri Lunch Delivery</p>
+            <p class="font-body-sm text-body-sm text-on-surface-variant">Window: 11:15 AM – 12:45 PM</p>
+          </div>
+        </div>
+        <button class="w-full py-3 bg-surface-container-high hover:bg-surface-container-highest text-on-surface rounded-full font-label-md text-label-md transition-colors min-h-[48px]" type="button">
+          Delivery Details
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Streamlined County Services Search & 3 Prominent Quick Categories -->
+<section class="w-full bg-surface-container-low px-6 lg:px-12 py-space-xl">
+  <div class="max-w-5xl mx-auto flex flex-col gap-space-lg text-center">
+    <div>
+      <span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Local Illinois Directory</span>
+      <h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Find Services Near You</h2>
+      <p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto mt-1">
+        Locate community meal sites, senior centers, and free mobility equipment loans in your county.
+      </p>
+    </div>
+
+    <!-- Clean Single Search Bar -->
+    <form class="relative max-w-2xl w-full mx-auto" id="county-search-form">
+      <span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-outline text-2xl">search</span>
+      <input class="w-full pl-14 pr-36 py-4 rounded-full bg-surface-container-lowest text-on-surface font-body-lg text-body-lg shadow-sm focus:outline-none focus:bg-surface-bright placeholder-outline border border-surface-container-high min-h-[56px]" id="search-input" placeholder="Enter Illinois County or Zip..." type="text" value="Sangamon County (62701)">
+      <button class="absolute right-2 top-2 bottom-2 px-6 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:bg-primary-container transition-all flex items-center justify-center" type="submit">
+        Find
+      </button>
+    </form>
+
+    <!-- 3 Quick Category Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-space-md pt-space-xs text-left">
+      <div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm border border-surface-container-high hover:shadow-md transition-shadow cursor-pointer flex items-center gap-space-sm">
+        <span class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed flex-shrink-0">
+          <span class="material-symbols-outlined text-2xl">holiday_village</span>
+        </span>
+        <div>
+          <h4 class="font-label-lg text-label-lg text-on-surface">Senior Centers</h4>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">Activities &amp; dining</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm border border-surface-container-high hover:shadow-md transition-shadow cursor-pointer flex items-center gap-space-sm">
+        <span class="w-12 h-12 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed flex-shrink-0">
+          <span class="material-symbols-outlined text-2xl">restaurant</span>
+        </span>
+        <div>
+          <h4 class="font-label-lg text-label-lg text-on-surface">Congregate Meals</h4>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">Free &amp; suggested donation</p>
+        </div>
+      </div>
+      <div class="bg-surface-container-lowest rounded-lg p-space-md shadow-sm border border-surface-container-high hover:shadow-md transition-shadow cursor-pointer flex items-center gap-space-sm">
+        <span class="w-12 h-12 rounded-full bg-secondary-fixed flex items-center justify-center text-on-secondary-fixed flex-shrink-0">
+          <span class="material-symbols-outlined text-2xl">wheelchair_pickup</span>
+        </span>
+        <div>
+          <h4 class="font-label-lg text-label-lg text-on-surface">Assistive Equipment</h4>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">Free loan closets</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Compact Emergency Safety & Adult Protective Services Card -->
+<section class="w-full bg-surface px-6 lg:px-12 py-space-lg">
+  <div class="max-w-7xl mx-auto">
+    <div class="bg-surface-container-low border border-surface-container-highest rounded-lg p-space-md flex flex-col md:flex-row items-center justify-between gap-space-md">
+      <div class="flex items-center gap-space-md text-left">
+        <span class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center flex-shrink-0">
+          <span class="material-symbols-outlined text-xl text-error">shield</span>
+        </span>
+        <div>
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="font-label-md text-label-md text-on-surface font-bold">Adult Protective Services &amp; Fraud Warning</span>
+            <span class="px-2 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-xs font-semibold">24/7 Hotline</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">
+            Report elder abuse, neglect, or phone scams claiming to be from the Illinois Secretary of State.
+          </p>
+        </div>
+      </div>
+      <div class="flex items-center gap-space-sm w-full md:w-auto flex-shrink-0">
+        <a class="px-5 py-2.5 bg-error text-on-error rounded-full font-label-md text-label-md shadow-sm hover:opacity-95 transition-opacity flex items-center gap-1.5 justify-center w-full md:w-auto" href="tel:18668001409">
+          <span class="material-symbols-outlined text-base">call</span>
+          <span class="">1-866-800-1409</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section></div>
+<!-- Interactive Persona Bar / Quick Navigation Switcher -->
+<section class="w-full bg-surface px-6 lg:px-12 py-space-md">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-space-md bg-surface-container rounded-lg p-space-sm">
+<span class="font-label-md text-label-md text-on-surface ml-2">Viewing Benefits Profile For:</span>
+<div class="flex flex-wrap items-center gap-2 w-full md:w-auto">
+<button class="persona-tab active px-5 py-2.5 rounded-full bg-secondary text-on-secondary font-label-md text-label-md shadow-sm transition-all min-h-[48px] flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-lg">elderly</span>
+<span class="">Older Adult (Self)</span>
+</button>
+<button class="persona-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm transition-all min-h-[48px] flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-lg">family_restroom</span>
+<span class="">Family Caregiver</span>
+</button>
+<button class="persona-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm transition-all min-h-[48px] flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-lg">military_tech</span>
+<span class="">Illinois Veteran (60+)</span>
+</button>
+<button class="persona-tab px-5 py-2.5 rounded-full bg-surface-container-lowest text-on-surface-variant hover:text-on-surface font-label-md text-label-md shadow-sm transition-all min-h-[48px] flex items-center gap-2" type="button">
+<span class="material-symbols-outlined text-lg">assignment_ind</span>
+<span class="">Designated Advocate / Case Rep</span>
+</button>
+</div>
+</div>
+</section>
+<!-- CORE STATE BENEFIT STATUS TRACKERS (Four Main Pillars) -->
+<section class="w-full bg-surface px-6 lg:px-12 py-space-xl">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Confidential Citizen Tracker</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Your State Benefit Status</h2>
+</div>
+<div class="flex items-center gap-space-sm font-body-sm text-body-sm text-on-surface-variant bg-surface-container-low px-4 py-2 rounded-full">
+<span class="material-symbols-outlined text-tertiary text-base">sync</span>
+<span class="">Synced with IDoA Database: Today, 9:15 AM CST</span>
+</div>
+</div>
+<!-- Bento Grid of 4 Core Benefits -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+<!-- 1. Community Care Program (CCP) -->
+<article class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-2 bg-tertiary"></div>
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">home_health</span>
+                IL Community Care Program (CCP)
+              </span>
+<span class="inline-flex items-center gap-1 text-on-tertiary-container bg-tertiary-container/20 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="w-2 h-2 rounded-full bg-tertiary"></span>
+                Active — Valid Nov 2026
+              </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">In-Home &amp; Adult Day Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              State-funded aide assistance helping you stay safe and comfortable in your own house. Covers personal grooming, light housekeeping, and medication checks.
+            </p>
+<!-- Status Metric Visualizer -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT space-y-space-sm mb-space-md">
+<div class="flex items-center justify-between font-label-sm text-label-sm text-on-surface">
+<span class="">Authorized Service Hours:</span>
+<span class="font-bold text-tertiary">18 Hours / Week Approved</span>
+</div>
+<div class="w-full bg-surface-container-high h-3 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 75%;"></div>
+</div>
+<div class="flex justify-between font-body-sm text-body-sm text-on-surface-variant">
+<span class="">Provider: Sangamon County Care Partners</span>
+<span class="text-tertiary font-semibold">12 hrs utilized this week</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<button class="px-5 py-3 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-secondary/90 transition-colors flex items-center gap-2 min-h-[48px]" type="button">
+<span class="material-symbols-outlined text-lg">calendar_month</span>
+<span class="">Manage Aide Schedule</span>
+</button>
+<button class="px-5 py-3 bg-surface-container-high text-on-surface rounded-full font-label-md text-label-md hover:bg-surface-container-highest transition-colors min-h-[48px]" type="button">
+              Request Assessment Review
+            </button>
+</div>
+</article>
+<!-- 2. Benefit Access Application (BAA) -->
+<article class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-2 bg-primary"></div>
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">directions_bus</span>
+                Benefit Access Program (BAA)
+              </span>
+<span class="inline-flex items-center gap-1 text-on-primary-fixed-variant bg-primary-fixed-dim/30 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm text-primary">verified</span>
+                Approved &amp; Active
+              </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Transit Pass &amp; License Plate Discount</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Illinois Secretary of State vehicle license plate fee reduction ($24 vs standard $151) and unlimited free rides on fixed-route public transit systems.
+            </p>
+<!-- Detail Pill Checklist -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm mb-space-md">
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-xl flex-shrink-0">directions_car</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block">License Plate Voucher</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Valid through Dec 31, 2026</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-low flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-primary text-xl flex-shrink-0">credit_card</span>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface block">RTA / Circuit Ride Free</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Card #IL-8849204 Active</span>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<button class="px-5 py-3 bg-primary text-on-primary rounded-full font-label-md text-label-md hover:bg-primary-container transition-colors flex items-center gap-2 min-h-[48px]" type="button">
+<span class="material-symbols-outlined text-lg">download</span>
+<span class="">Download Digital Discount Pass</span>
+</button>
+<button class="px-5 py-3 bg-surface-container-high text-on-surface rounded-full font-label-md text-label-md hover:bg-surface-container-highest transition-colors min-h-[48px]" type="button">
+              Renew for 2027
+            </button>
+</div>
+</article>
+<!-- 3. Senior Health Insurance Program (SHIP) -->
+<article class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-2 bg-secondary"></div>
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">medical_services</span>
+                Medicare / SHIP Advocacy
+              </span>
+<span class="inline-flex items-center gap-1 text-secondary bg-secondary-container/30 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">event</span>
+                Consultation Scheduled
+              </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Prescription &amp; Medicare Counseling</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Unbiased, free counseling from certified Illinois volunteers. Learn about Extra Help (Low Income Subsidy) and save on Part D copays.
+            </p>
+<!-- Appointment Detail Box -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT flex items-center justify-between gap-space-sm mb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-secondary text-2xl">person_pin</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">Counselor: Evelyn Harper</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Wednesday, Oct 22 • 10:30 AM (Phone Call)</span>
+</div>
+</div>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary font-label-sm text-label-sm">Confirmed</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<button class="px-5 py-3 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-secondary/90 transition-colors flex items-center gap-2 min-h-[48px]" type="button">
+<span class="material-symbols-outlined text-lg">edit_calendar</span>
+<span class="">Reschedule Session</span>
+</button>
+<button class="px-5 py-3 bg-surface-container-high text-on-surface rounded-full font-label-md text-label-md hover:bg-surface-container-highest transition-colors min-h-[48px]" type="button">
+              Compare Prescription Drug Costs
+            </button>
+</div>
+</article>
+<!-- 4. Nutrition & Home-Delivered Meals -->
+<article class="bg-surface-container-lowest rounded-lg p-space-lg shadow-md hover:shadow-xl transition-shadow flex flex-col justify-between relative overflow-hidden group">
+<div class="absolute top-0 left-0 right-0 h-2 bg-tertiary-container"></div>
+<div>
+<div class="flex items-center justify-between gap-space-sm mb-space-md">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">restaurant</span>
+                Senior Nutrition Program
+              </span>
+<span class="inline-flex items-center gap-1 text-tertiary bg-tertiary-fixed-dim/20 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+                Active Route: Mon - Fri
+              </span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-space-xs">Prairie Meals on Wheels</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-space-md">
+              Warm, balanced lunch deliveries tailored to dietary restrictions (low sodium, diabetic-friendly) with a daily wellbeing safety check.
+            </p>
+<!-- Delivery Tracker Visual -->
+<div class="bg-surface-container-low p-space-md rounded-DEFAULT flex flex-col gap-2 mb-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface">Today's Delivery Window:</span>
+<span class="font-label-md text-label-md text-primary">11:15 AM - 12:45 PM</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary text-base">nutrition</span>
+<span class="">Menu: Roast Turkey, Garden Squash, Whole Grain Roll &amp; Chilled Milk</span>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-sm">
+<button class="px-5 py-3 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-secondary/90 transition-colors flex items-center gap-2 min-h-[48px]" type="button">
+<span class="material-symbols-outlined text-lg">tune</span>
+<span class="">Change Diet Preferences</span>
+</button>
+<button class="px-5 py-3 bg-surface-container-high text-on-surface rounded-full font-label-md text-label-md hover:bg-surface-container-highest transition-colors min-h-[48px]" type="button">
+              Pause Days (Vacation)
+            </button>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- County Locator: Senior Centers, Fall Classes, Dining & Loan Closets -->
+<section class="w-full bg-surface-container-low px-6 lg:px-12 py-space-2xl">
+<div class="max-w-7xl mx-auto flex flex-col gap-space-lg">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div>
+<span class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-bold">Local Community Directory</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mt-1">Find Services in Your Illinois County</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mt-1">
+            Access free activities, senior center hot lunches, matter-of-balance fall prevention workshops, and free walker or wheelchair loan closets.
+          </p>
+</div>
+</div>
+<!-- Search & Filters Container -->
+<div class="bg-surface-container-lowest p-space-md sm:p-space-lg rounded-lg shadow-md flex flex-col gap-space-md">
+<form class="flex flex-col md:flex-row items-center gap-space-sm" id="county-search-form">
+<div class="relative flex-grow w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline text-2xl">search</span>
+<input class="w-full pl-12 pr-4 py-4 rounded-full bg-surface text-on-surface font-body-lg text-body-lg focus:outline-none focus:bg-surface-bright placeholder-outline transition-all min-h-[56px]" id="search-input" placeholder="Enter ZIP code (e.g. 62701, 60601) or Illinois County name..." type="text" value="Sangamon County (62701)">
+</div>
+<button class="w-full md:w-auto px-8 py-4 bg-primary text-on-primary rounded-full font-label-lg text-label-lg shadow-md hover:bg-primary-container transition-all flex items-center justify-center gap-2 min-h-[56px] flex-shrink-0" type="submit">
+<span class="material-symbols-outlined">pin_drop</span>
+<span class="">Search Area</span>
+</button>
+</form>
+<!-- Service Category Badges -->
+<div class="flex flex-wrap items-center gap-2 pt-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant mr-2">Filter by Service:</span>
+<button class="filter-chip active px-4 py-2 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm transition-colors" type="button">All Locations</button>
+<button class="filter-chip px-4 py-2 rounded-full bg-surface text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">Congregate Dining Centers</button>
+<button class="filter-chip px-4 py-2 rounded-full bg-surface text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">Fall Prevention Classes</button>
+<button class="filter-chip px-4 py-2 rounded-full bg-surface text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">Assistive Tech Loan Closets</button>
+<button class="filter-chip px-4 py-2 rounded-full bg-surface text-on-surface hover:bg-surface-container-high font-label-sm text-label-sm transition-colors" type="button">Senior Transport Shuttles</button>
+</div>
+</div>
+<!-- Local Results Bento Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg">
+<!-- Result 1 -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2 mb-space-sm">
+<span class="inline-flex items-center gap-1 text-tertiary bg-tertiary-fixed/40 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs">group</span>
+                Senior Community Center
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">1.2 miles away</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Lincoln Prairie Senior Center</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">701 S. 6th Street, Springfield, IL 62701</p>
+<div class="space-y-2 mb-space-md">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-base">restaurant</span>
+<span class="">Hot Congregate Lunch served Mon-Fri at 11:30 AM ($2 suggested donation)</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-base">accessible</span>
+<span class="">Wheelchair accessible entrance &amp; free shuttle pickup</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between gap-space-sm">
+<a class="font-label-md text-label-md text-secondary hover:underline flex items-center gap-1" href="tel:2175550198">
+<span class="material-symbols-outlined text-lg">call</span>
+              (217) 555-0198
+            </a>
+<button class="px-4 py-2.5 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm transition-colors min-h-[48px]" type="button">
+              View Activity Schedule
+            </button>
+</div>
+</div>
+<!-- Result 2 -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2 mb-space-sm">
+<span class="inline-flex items-center gap-1 text-primary bg-primary-fixed/40 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs">sports_gymnastics</span>
+                Fall Prevention &amp; Fitness
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">2.4 miles away</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Sangamon County YMCA 'A Matter of Balance'</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">1601 4th St, Springfield, IL 62703</p>
+<div class="space-y-2 mb-space-md">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-base">event_available</span>
+<span class="">8-Week Evidence-Based Fall Prevention Workshop</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-base">savings</span>
+<span class="">100% Free under IDoA Title III-D Grant</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between gap-space-sm">
+<a class="font-label-md text-label-md text-secondary hover:underline flex items-center gap-1" href="tel:2175550482">
+<span class="material-symbols-outlined text-lg">call</span>
+              (217) 555-0482
+            </a>
+<button class="px-4 py-2.5 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm transition-colors min-h-[48px]" type="button">
+              Reserve Free Seat
+            </button>
+</div>
+</div>
+<!-- Result 3 -->
+<div class="bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col justify-between">
+<div>
+<div class="flex items-start justify-between gap-2 mb-space-sm">
+<span class="inline-flex items-center gap-1 text-secondary bg-secondary-fixed/50 px-3 py-1 rounded-full font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-xs">healing</span>
+                Assistive Equipment Loan Closet
+              </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">3.1 miles away</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-1">Central Illinois Independence Gear Locker</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-sm">2200 E. Cook St, Springfield, IL 62703</p>
+<div class="space-y-2 mb-space-md">
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-base">wheelchair_pickup</span>
+<span class="">Wheelchairs, walkers, shower transfer chairs &amp; ramps</span>
+</div>
+<div class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface">
+<span class="material-symbols-outlined text-primary text-base">check_circle</span>
+<span class="">Free 90-day renewable loans for Illinois residents</span>
+</div>
+</div>
+</div>
+<div class="pt-space-sm flex items-center justify-between gap-space-sm">
+<a class="font-label-md text-label-md text-secondary hover:underline flex items-center gap-1" href="tel:2175550719">
+<span class="material-symbols-outlined text-lg">call</span>
+              (217) 555-0719
+            </a>
+<button class="px-4 py-2.5 rounded-full bg-surface-container-high hover:bg-surface-container-highest text-on-surface font-label-sm text-label-sm transition-colors min-h-[48px]" type="button">
+              Check Item Availability
+            </button>
+</div>
+</div>
+</div>
+<!-- Embedded Location Area Map Placeholder Card -->
+<div class="w-full bg-surface-container-lowest rounded-lg p-space-md shadow-md flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-2xl">map</span>
+</div>
+<div>
+<span class="font-label-lg text-label-lg text-on-surface block">Area Agency on Aging (AAA) Map View</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Looking for rural transit shuttles or county van pick-ups?</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<button class="w-full md:w-auto px-6 py-3 bg-secondary text-on-secondary rounded-full font-label-md text-label-md hover:bg-secondary/90 transition-colors text-center min-h-[48px]" type="button">
+            Download Sangamon County Guide (PDF)
+          </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Elder Rights, APS & Fraud Warning Center (Critical Safety Banner) -->
+<section class="w-full bg-surface px-6 lg:px-12 py-space-2xl">
+<div class="max-w-7xl mx-auto">
+<div class="bg-surface-container-highest/60 rounded-lg p-space-lg sm:p-space-xl shadow-md">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+<div class="lg:col-span-8 flex flex-col gap-space-md">
+<div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm w-fit font-bold">
+<span class="material-symbols-outlined text-base text-error">security</span>
+              Senior Rights &amp; Protective Support
+            </div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+              Adult Protective Services &amp; Fraud Alert Protection
+            </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+              Every older adult in Illinois deserves safety from physical neglect, verbal harm, and financial exploitation. If you suspect an elder is being coerced, isolated, or scammed, immediate confidential protection is available under Illinois Compiled Statutes.
+            </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-2">
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-lowest shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-error text-2xl">phone_callback</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">24-Hour APS Crisis Hotline</span>
+<a class="font-headline-sm text-headline-sm text-error font-bold hover:underline" href="tel:18668001409">1-866-800-1409</a>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">TTY: 1-888-206-1327</span>
+</div>
+</div>
+<div class="p-space-sm rounded-DEFAULT bg-surface-container-lowest shadow-sm flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-tertiary text-2xl">gavel</span>
+<div>
+<span class="font-label-md text-label-md text-on-surface block">Senior Legal Assistance Hotline</span>
+<a class="font-headline-sm text-headline-sm text-tertiary font-bold hover:underline" href="tel:18882528966">Free Legal Advocacy</a>
+<span class="font-body-sm text-body-sm text-on-surface-variant block">Wills, powers of attorney &amp; housing defense</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Elder Scam Warning Card -->
+<div class="lg:col-span-4 bg-surface-container-lowest rounded-DEFAULT p-space-md shadow-md flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs text-error font-label-md text-label-md">
+<span class="material-symbols-outlined">warning</span>
+<span class="">Active Scam Alert in Illinois</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface">
+              Beware of callers claiming to be from the <strong>Illinois Secretary of State</strong> demanding gift cards for driver license renewal or Medicare card updates.
+            </p>
+<div class="p-2.5 rounded bg-surface-container-low text-on-surface-variant font-body-sm text-body-sm">
+              The State of Illinois will <strong>never</strong> request banking passwords or gift card payments by phone.
+            </div>
+<button class="w-full mt-2 px-4 py-3 bg-secondary-container text-on-secondary-container rounded-full font-label-md text-label-md hover:bg-secondary-container/80 transition-colors flex items-center justify-center gap-2 min-h-[48px]" type="button">
+<span class="material-symbols-outlined text-lg">flag</span>
+<span class="">Report a Phone Scam</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Helpful Step-By-Step Assistance Card for Advocates -->
+<section class="w-full bg-surface px-6 lg:px-12 pb-space-2xl">
+<div class="max-w-7xl mx-auto">
+<div class="bg-gradient-to-r from-secondary to-tertiary rounded-lg p-space-lg sm:p-space-xl text-on-secondary flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-xl">
+<div class="flex flex-col gap-2 max-w-2xl">
+<span class="inline-flex items-center gap-2 font-label-md text-label-md text-secondary-fixed">
+<span class="material-symbols-outlined text-lg">touch_app</span>
+            One-On-One Application Navigator
+          </span>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-secondary">
+            Feeling Overwhelmed by Paperwork?
+          </h2>
+<p class="font-body-lg text-body-lg text-on-secondary/90">
+            A certified local Case Coordination Unit (CCU) specialist can come to your home or meet at your community library to fill out Benefit Access, SNAP, or Community Care applications with you.
+          </p>
+</div>
+<div class="flex flex-col sm:flex-row items-center gap-space-sm w-full md:w-auto flex-shrink-0">
+<button class="w-full sm:w-auto px-8 py-4 bg-primary text-on-primary rounded-full font-label-lg text-label-lg shadow-lg hover:bg-primary-container transition-all flex items-center justify-center gap-2 min-h-[56px]" type="button">
+<span class="material-symbols-outlined">support_agent</span>
+<span class="">Request In-Home Navigator</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<script>
+  // Simple micro-interactions for persona switcher and readability toggle
+  document.addEventListener('DOMContentLoaded', () => {
+    // Persona tabs
+    const personaTabs = document.querySelectorAll('.persona-tab');
+    personaTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        personaTabs.forEach(t => {
+          t.classList.remove('bg-secondary', 'text-on-secondary');
+          t.classList.add('bg-surface-container-lowest', 'text-on-surface-variant');
+        });
+        tab.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant');
+        tab.classList.add('bg-secondary', 'text-on-secondary');
+      });
+    });
+
+    // Category filter chips
+    const filterChips = document.querySelectorAll('.filter-chip');
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => {
+          c.classList.remove('bg-secondary', 'text-on-secondary');
+          c.classList.add('bg-surface', 'text-on-surface');
+        });
+        chip.classList.remove('bg-surface', 'text-on-surface');
+        chip.classList.add('bg-secondary', 'text-on-secondary');
+      });
+    });
+
+    // Readability enhance button simulation
+    const contrastBtn = document.getElementById('toggle-contrast-btn');
+    let isEnhanced = false;
+    if (contrastBtn) {
+      contrastBtn.addEventListener('click', () => {
+        isEnhanced = !isEnhanced;
+        if (isEnhanced) {
+          document.body.classList.add('contrast-125');
+          contrastBtn.querySelector('span:last-child').textContent = 'Standard Readability';
+        } else {
+          document.body.classList.remove('contrast-125');
+          contrastBtn.querySelector('span:last-child').textContent = 'Enhance Text Readability';
+        }
+      });
+    }
+
+    // Search form prevent reload
+    const searchForm = document.getElementById('county-search-form');
+    if (searchForm) {
+      searchForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+      });
+    }
+  });
+</script></main><footer class="w-full bg-surface-container-low text-on-surface mt-space-2xl"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-lg pb-space-lg mb-space-lg"><div class="md:col-span-1"><div class="flex items-center gap-space-sm mb-space-sm"><span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-secondary text-on-secondary font-bold text-xs">IL</span><span class="font-label-lg text-label-lg text-secondary">State of Illinois</span></div><p class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Department on Aging</p><p class="font-body-sm text-body-sm text-on-surface-variant">COMPASS: Caregiver Outreach, Modernization, Provider Alignment, and Support System.</p></div><div><p class="font-label-md text-label-md text-secondary mb-space-sm">Crisis &amp; Emergency Helpline</p><div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.03)] space-y-1 mb-space-sm"><p class="font-label-sm text-label-sm text-on-surface font-semibold">Senior HelpLine (Toll-Free 24/7)</p><a class="font-headline-sm text-headline-sm text-primary hover:underline font-bold block" href="tel:18002528966">1-800-252-8966</a><p class="font-body-sm text-body-sm text-on-surface-variant">TTY: 1-888-206-1327</p></div><div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.03)] space-y-1"><p class="font-label-sm text-label-sm text-on-surface font-semibold">Adult Protective Services</p><a class="font-label-md text-label-md text-error hover:underline block font-bold" href="tel:18668001409">1-866-800-1409</a></div></div><div><p class="font-label-md text-label-md text-secondary mb-space-sm">Statutory Support &amp; Acts</p><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">ILCS Act 4509: Caregiver Support Act</a></li><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">Illinois Aging Community Care Program</a></li><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">State Plan on Aging FY 2022-2025</a></li><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">Respite Care Grant Standards</a></li></ul></div><div><p class="font-label-md text-label-md text-secondary mb-space-sm">Compliance &amp; Accessibility</p><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class=""><a class="hover:text-primary hover:underline" href="#">State of Illinois Privacy Statement</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">Illinois Information Technology Accessibility (IITA)</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">ADA Grievance Procedure</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">Language Access Coordinator</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">Freedom of Information Act (FOIA)</a></li></ul></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><p class="">© 2025 State of Illinois Department on Aging. Authorized under Illinois Compiled Statutes (ILCS Act 4509).</p><div class="flex items-center gap-space-lg"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-base text-primary">verified</span><span class="">Statutory Compliance Active</span></span><span class="">WCAG 2.1 AA Compliant</span></div></div></div></footer>
+
+</body></html>

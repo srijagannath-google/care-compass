@@ -1,0 +1,279 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_standard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = {
+  darkMode: "class",
+  theme: {
+    extend: {
+      "colors": {
+        "surface-container-lowest": "#ffffff",
+        "inverse-on-surface": "#eef0ff",
+        "on-surface": "#131b2e",
+        "secondary": "#3e6185",
+        "on-tertiary-fixed": "#001f29",
+        "on-primary-fixed-variant": "#6e3900",
+        "surface-variant": "#dae2fd",
+        "error": "#ba1a1a",
+        "outline-variant": "#dbc2b0",
+        "primary": "#8d4b00",
+        "on-tertiary": "#ffffff",
+        "on-secondary": "#ffffff",
+        "on-primary": "#ffffff",
+        "primary-container": "#b15f00",
+        "surface-bright": "#faf8ff",
+        "surface-container-highest": "#dae2fd",
+        "on-primary-container": "#fffbff",
+        "primary-fixed-dim": "#ffb77d",
+        "inverse-primary": "#ffb77d",
+        "on-error": "#ffffff",
+        "secondary-container": "#b2d5ff",
+        "tertiary": "#00647e",
+        "tertiary-fixed": "#b9eaff",
+        "surface-container-low": "#f2f3ff",
+        "surface": "#faf8ff",
+        "on-tertiary-fixed-variant": "#004d62",
+        "error-container": "#ffdad6",
+        "surface-tint": "#904d00",
+        "on-secondary-fixed-variant": "#24496c",
+        "on-primary-fixed": "#2f1500",
+        "tertiary-container": "#227e9a",
+        "on-surface-variant": "#554336",
+        "on-secondary-container": "#395c80",
+        "on-secondary-fixed": "#001d35",
+        "on-background": "#131b2e",
+        "secondary-fixed": "#d0e4ff",
+        "on-error-container": "#93000a",
+        "surface-container-high": "#e2e7ff",
+        "primary-fixed": "#ffdcc3",
+        "surface-dim": "#d2d9f4",
+        "inverse-surface": "#283044",
+        "on-tertiary-container": "#fafdff",
+        "surface-container": "#eaedff",
+        "outline": "#887364",
+        "background": "#faf8ff",
+        "secondary-fixed-dim": "#a7caf3",
+        "tertiary-fixed-dim": "#81d1f0"
+      },
+      "borderRadius": {
+        "DEFAULT": "1rem",
+        "lg": "2rem",
+        "xl": "3rem",
+        "full": "9999px"
+      },
+      "spacing": {
+        "gutter-lg": "2rem",
+        "margin-md": "2rem",
+        "margin": "1.5rem",
+        "margin-lg": "3.5rem",
+        "space-md": "1.25rem",
+        "space-xs": "0.375rem",
+        "space-2xl": "4.5rem",
+        "space-xl": "3rem",
+        "space-sm": "0.75rem",
+        "margin-sm": "1rem",
+        "gutter": "1.5rem",
+        "space-lg": "2rem",
+        "gutter-sm": "1rem"
+      },
+      "fontFamily": {
+        "label-lg": ["Lexend"],
+        "body-lg": ["Lexend"],
+        "body-md": ["Lexend"],
+        "body-xl": ["Lexend"],
+        "label-md": ["Lexend"],
+        "headline-sm": ["Lexend"],
+        "headline-md": ["Lexend"],
+        "headline-lg-mobile": ["Lexend"],
+        "headline-xl": ["Lexend"],
+        "headline-lg": ["Lexend"],
+        "body-sm": ["Lexend"],
+        "headline-xl-mobile": ["Lexend"],
+        "label-sm": ["Lexend"]
+      },
+      "fontSize": {
+        "label-lg": ["1.125rem", {"lineHeight": "1.6rem", "letterSpacing": "0.02em", "fontWeight": "600"}],
+        "body-lg": ["1.125rem", {"lineHeight": "1.8rem", "letterSpacing": "0.01em", "fontWeight": "400"}],
+        "body-md": ["1rem", {"lineHeight": "1.6rem", "letterSpacing": "0.015em", "fontWeight": "400"}],
+        "body-xl": ["1.25rem", {"lineHeight": "2rem", "letterSpacing": "0.01em", "fontWeight": "400"}],
+        "label-md": ["1rem", {"lineHeight": "1.5rem", "letterSpacing": "0.02em", "fontWeight": "600"}],
+        "headline-sm": ["1.375rem", {"lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "600"}],
+        "headline-md": ["1.75rem", {"lineHeight": "2.4rem", "letterSpacing": "0em", "fontWeight": "600"}],
+        "headline-lg-mobile": ["1.75rem", {"lineHeight": "2.25rem", "letterSpacing": "0em", "fontWeight": "600"}],
+        "headline-xl": ["2.75rem", {"lineHeight": "3.5rem", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+        "headline-lg": ["2.25rem", {"lineHeight": "3rem", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+        "body-sm": ["0.875rem", {"lineHeight": "1.4rem", "letterSpacing": "0.02em", "fontWeight": "500"}],
+        "headline-xl-mobile": ["2rem", {"lineHeight": "2.6rem", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+        "label-sm": ["0.875rem", {"lineHeight": "1.25rem", "letterSpacing": "0.03em", "fontWeight": "600"}]
+      }
+    }
+  }
+}</script></head><body class="bg-surface font-body-md text-on-surface"><header class="fixed top-0 w-full z-50 bg-surface-container-lowest/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.06)]"><div class="bg-secondary text-on-secondary px-6 lg:px-12 py-1.5"><div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4 font-body-sm text-body-sm"><div class="flex items-center gap-space-sm"><span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-surface-container-lowest text-secondary font-bold text-[10px]">IL</span><span class="">An official State of Illinois government application</span></div><div class="flex items-center gap-space-lg"><div class="flex items-center gap-space-xs font-label-sm text-label-sm"><span class="text-secondary-fixed">Senior HelpLine 24/7:</span><a class="font-bold underline text-on-secondary hover:text-secondary-fixed transition-colors" href="tel:18002528966">1-800-252-8966</a></div><div class="h-3 w-px bg-on-secondary/30 hidden sm:block"></div><div class="flex items-center gap-space-xs"><button aria-label="Standard Text" class="hover:text-secondary-fixed transition-colors" type="button">A-</button><span class="">/</span><button aria-label="Enlarge Text" class="hover:text-secondary-fixed transition-colors font-bold" type="button">A+</button></div><div class="h-3 w-px bg-on-secondary/30 hidden sm:block"></div><button class="flex items-center gap-1 hover:text-secondary-fixed transition-colors" type="button"><span class="material-symbols-outlined text-sm leading-none">contrast</span><span class="">High Contrast</span></button><div class="h-3 w-px bg-on-secondary/30 hidden sm:block"></div><div class="flex items-center gap-2"><span class="font-label-sm text-label-sm hover:underline cursor-pointer">EN</span><span class="">•</span><span class="font-label-sm text-label-sm hover:underline cursor-pointer text-on-secondary/80">ES</span><span class="">•</span><span class="font-label-sm text-label-sm hover:underline cursor-pointer text-on-secondary/80">PL</span></div></div></div></div><div class="h-20 max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between gap-space-md"><div class="flex items-center gap-space-md"><img alt="State of Illinois COMPASS Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8xij0tJuBCSQyZCDYPRLU7ADLTdEMm0_1IS41PjqcjcOaNIfS07kBmpoyccbwCHsHlASvO3fmtYCrO3in_J_AYik4QnI9Ic2ibsA9Zy7kmVuRHBcD4lZiIp4ha2pZXNBB3LE-EQMhO7kEXefR61Y00q0wy5h9MrX3gdGcdZzjYENroVyvTBE_FKpKBSi4edsARyX_C1xPjDAJrSunHUrXSRTpLPkzdjoEvOu_EA8"><div class="flex flex-col"><span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">State of Illinois | Department on Aging</span><span class="font-headline-sm text-headline-sm font-bold text-on-surface leading-tight">COMPASS Portal</span></div></div><div class="flex items-center gap-space-md"><button aria-label="View alerts and notifications" class="relative p-2 rounded-full hover:bg-surface-container transition-colors" type="button"><span class="material-symbols-outlined text-secondary">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-primary rounded-full"></span></button><div class="hidden md:flex items-center gap-space-sm pl-2"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkVM37IwCWbH9RF2IAibdNncXkhFFDOXGg3DnsfIZLar0OWdvsrRqcBd9EUczdp8GVOgsnm1LtIG2aG_kRt4OKdI4_X8cJuL91zwE1fs4yTI2I4FMQFVwHvkurlmi8gahyACouEfbgUxW3xQeJdTXUHwimZZjLOPGWS25vmMJNlpmKc7Y5kK4VqTz7S_D9gH2EtbKr4YDvLz78RTk0OQgEVwciXU8axMa1evR2jog"><div class="flex flex-col text-left"><span class="font-label-sm text-label-sm text-on-surface leading-none">Patricia Williams</span><span class="font-body-sm text-body-sm text-on-surface-variant leading-tight">Senior Services Coord • Springfield</span></div></div><a class="font-label-sm text-label-sm text-secondary hover:text-on-surface px-3 py-1.5 rounded-full hover:bg-surface-container transition-colors" data-path="login" href="#">Sign Out / IL.gov ID</a></div></div><div class="bg-surface-container-low"><div class="max-w-7xl mx-auto px-6 lg:px-12"><nav class="flex items-center gap-2 py-2 overflow-x-auto scrollbar-none" data-active-classes="bg-primary-container text-on-primary-container font-label-md text-label-md rounded-full shadow-sm"><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="caregiver-hub-and-respite" href="#">Caregiver Hub &amp; Respite</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="senior-citizen-benefits" href="#">Senior Citizen Benefits</a><a aria-current="page" class="px-4 py-2 transition-all whitespace-nowrap bg-primary-container text-on-primary-container font-label-md text-label-md rounded-full shadow-sm" data-path="veterans-aid" href="#">Veterans Aid</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="provider-alignment" href="#">Provider Alignment</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="agency-staff-case-mgmt" href="#">Agency Staff Case Mgmt</a><a class="px-4 py-2 rounded-full text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all whitespace-nowrap font-label-md text-label-md" data-path="resources-and-statutes-act-4509" href="#">Resources &amp; Statutes (Act 4509)</a></nav></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-200px)]"><div class="flex flex-col w-full">
+<div class="relative overflow-hidden bg-gradient-to-b from-surface-container-high to-surface pt-space-xl pb-space-2xl px-6 lg:px-12"><div class="max-w-4xl mx-auto text-center flex flex-col items-center py-6"><span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm mb-4 font-semibold"><span class="material-symbols-outlined text-sm">military_tech</span><span class="">Illinois Veteran Caregiver &amp; Senior Alignment</span></span><h1 class="font-headline-xl text-headline-xl text-on-surface font-bold tracking-tight mb-4 leading-tight">Connect Federal VA Benefits with Illinois Aging Programs</h1><p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed mb-6">Wartime veterans, surviving spouses, and family caregivers can stack VA Aid &amp; Attendance stipends with Illinois Department on Aging in-home care without any benefit reduction or forfeiture.</p><div class="flex flex-wrap items-center justify-center gap-4"><a class="inline-flex items-center justify-center gap-2 bg-primary text-on-primary font-label-lg text-label-lg px-8 py-3.5 rounded-full shadow-md hover:bg-primary-container transition-all" href="#eligibility-checker"><span class="material-symbols-outlined">verified_user</span><span class="">Check Combined VA &amp; State Benefits</span></a><a class="inline-flex items-center justify-center gap-2 bg-surface-container-lowest text-secondary font-label-md text-label-md px-6 py-3.5 rounded-full shadow-sm hover:bg-surface-container transition-all" href="#cvac-liaison"><span class="material-symbols-outlined">contacts</span><span class="">Contact County Officer</span></a></div></div></div>
+
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-space-2xl w-full"><div class="max-w-7xl mx-auto"><div class="text-center max-w-3xl mx-auto mb-space-lg"><span class="font-label-md text-label-md text-primary uppercase tracking-wider font-semibold">Statutory Harmony • 38 ILCS 4509</span><h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">Federal &amp; State Dual-Enrollment at a Glance</h2><p class="font-body-md text-body-md text-on-surface-variant mt-2">Stack federal VA Aid &amp; Attendance ($1,478–$2,727/mo) with state In-Home Care (15–30 hrs/wk) without penalty.</p></div><div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg"><div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between"><div class="space-y-3"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm px-3 py-1 bg-secondary-container text-on-secondary-container font-bold rounded-full">Federal Benefit</span><span class="text-xs font-semibold text-secondary flex items-center gap-1"><span class="material-symbols-outlined text-sm">account_balance</span> U.S. Dept of Veterans Affairs</span></div><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">VA Aid &amp; Attendance Pension</h3><p class="font-body-sm text-body-sm text-on-surface-variant">Direct, tax-free monthly monetary stipend paid directly to qualified wartime veterans or surviving spouses to offset long-term care costs.</p><div class="bg-surface-container-low p-space-sm rounded-xl"><div class="text-2xl font-bold text-secondary font-headline-sm">$1,478 – $2,727 <span class="text-body-sm font-normal text-on-surface-variant">/ month</span></div><p class="text-xs text-on-surface-variant mt-1">Disbursed directly by the VA; does not count against state program income limits.</p></div></div></div><div class="bg-surface-container-lowest p-space-lg rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col justify-between"><div class="space-y-3"><div class="flex items-center justify-between"><span class="font-label-sm text-label-sm px-3 py-1 bg-primary-fixed text-on-primary-fixed font-bold rounded-full">Illinois State Match</span><span class="text-xs font-semibold text-primary flex items-center gap-1"><span class="material-symbols-outlined text-sm">home_health</span> IL Dept on Aging (IDoA)</span></div><h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Community Care Program (CCP)</h3><p class="font-body-sm text-body-sm text-on-surface-variant">State-funded, hands-on personal support attendants, automated medication management, adult day vouchers, and family respite care.</p><div class="bg-surface-container-low p-space-sm rounded-xl"><div class="text-2xl font-bold text-primary font-headline-sm">15 – 30 hours <span class="text-body-sm font-normal text-on-surface-variant">care / week</span></div><p class="text-xs text-on-surface-variant mt-1">Dispatched through local Area Agencies on Aging at zero out-of-pocket cost.</p></div></div></div></div></div></section>
+<section class="bg-surface-container-low py-space-2xl px-6 lg:px-12 w-full"><div class="max-w-7xl mx-auto"><div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-space-md"><div><span class="font-label-md text-label-md text-secondary uppercase tracking-wider font-semibold">State Long-Term Care</span><h2 class="font-headline-lg text-headline-lg text-on-surface font-bold mt-1">Illinois Veterans' Homes Status</h2></div><span class="font-body-sm text-body-sm text-on-surface-variant">Direct bed tracking for skilled nursing &amp; memory care</span></div><div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden overflow-x-auto"><div class="grid grid-cols-1 md:grid-cols-5 divide-y md:divide-y-0 md:divide-x divide-surface-container"><div class="p-space-sm flex flex-col justify-between gap-2"><div class="flex items-center justify-between"><span class="font-headline-sm text-body-md font-bold text-on-surface">Quincy</span><span class="text-xs text-on-surface-variant font-medium">Adams Co.</span></div><div class="text-xs space-y-1"><div class="">Skilled: <strong class="text-tertiary">3 Open</strong></div><div class="">Memory: <span class="text-primary font-semibold">Waitlist (3 wk)</span></div></div><div class="text-[11px] text-on-surface-variant">(217) 222-8641</div></div><div class="p-space-sm flex flex-col justify-between gap-2"><div class="flex items-center justify-between"><span class="font-headline-sm text-body-md font-bold text-on-surface">Manteno</span><span class="text-xs text-on-surface-variant font-medium">Kankakee Co.</span></div><div class="text-xs space-y-1"><div class="">Skilled: <span class="text-primary font-semibold">Waitlist (2 wk)</span></div><div class="">Memory: <strong class="text-tertiary">2 Open</strong></div></div><div class="text-[11px] text-on-surface-variant">(815) 468-6581</div></div><div class="p-space-sm flex flex-col justify-between gap-2"><div class="flex items-center justify-between"><span class="font-headline-sm text-body-md font-bold text-on-surface">LaSalle</span><span class="text-xs text-on-surface-variant font-medium">LaSalle Co.</span></div><div class="text-xs space-y-1"><div class="">Skilled: <strong class="text-tertiary">1 Open</strong></div><div class="">Memory: <span class="text-primary font-semibold">Waitlist (4 wk)</span></div></div><div class="text-[11px] text-on-surface-variant">(815) 223-0303</div></div><div class="p-space-sm flex flex-col justify-between gap-2"><div class="flex items-center justify-between"><span class="font-headline-sm text-body-md font-bold text-on-surface">Anna</span><span class="text-xs text-on-surface-variant font-medium">Union Co.</span></div><div class="text-xs space-y-1"><div class="">Skilled: <strong class="text-tertiary">4 Open</strong></div><div class="">Domiciliary: <strong class="text-tertiary">Available</strong></div></div><div class="text-[11px] text-on-surface-variant">(618) 833-6302</div></div><div class="p-space-sm flex flex-col justify-between gap-2"><div class="flex items-center justify-between"><span class="font-headline-sm text-body-md font-bold text-on-surface">Chicago</span><span class="text-xs text-on-surface-variant font-medium">Cook Co.</span></div><div class="text-xs space-y-1"><div class="">Skilled: <span class="text-primary font-semibold">High Demand</span></div><div class="">Memory: <span class="text-primary font-semibold">Waitlist (6 wk)</span></div></div><div class="text-[11px] text-on-surface-variant">(773) 794-3763</div></div></div></div></div></section>
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-space-2xl w-full" id="eligibility-checker">
+<div class="bg-surface-container-lowest rounded-2xl shadow-xl overflow-hidden grid grid-cols-1 lg:grid-cols-12">
+<div class="lg:col-span-5 bg-gradient-to-br from-secondary to-on-surface p-space-xl text-on-secondary flex flex-col justify-between">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-on-secondary/15 font-label-sm text-label-sm mb-4">
+<span class="material-symbols-outlined text-sm">calculate</span>
+<span class="">Interactive Tool • No Sign-in Needed</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold">Fast Dual-Benefit Eligibility Estimator</h2>
+<p class="font-body-md text-body-md text-on-secondary/85 mt-3 leading-relaxed">
+            Answer 4 quick questions regarding wartime service era and daily living needs to generate an instant, combined VA × State benefit roadmap.
+          </p>
+<div class="mt-8 space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-on-secondary/20 flex items-center justify-center font-bold text-sm">1</div>
+<span class="font-body-sm text-body-sm">Wartime service qualification check</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-on-secondary/20 flex items-center justify-center font-bold text-sm">2</div>
+<span class="font-body-sm text-body-sm">State asset exemption calculation</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-on-secondary/20 flex items-center justify-center font-bold text-sm">3</div>
+<span class="font-body-sm text-body-sm">Immediate local CVAC Officer assignment</span>
+</div>
+</div>
+</div>
+<div class="pt-8 text-on-secondary/70 text-xs">
+          Protected under State of Illinois Administrative Code Title 89, Ch. II. Information entered is never stored or transmitted to external bureaus.
+        </div>
+</div>
+<div class="lg:col-span-7 p-space-xl flex flex-col justify-between">
+<form class="space-y-space-md" id="vet-calc-form" onsubmit="event.preventDefault(); window.calculateVetBenefits();">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="service-era">
+                Service Era / Conflict
+              </label>
+<select class="w-full h-[52px] px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-colors outline-none" id="service-era">
+<option value="vietnam">Vietnam Era (1961 - 1975)</option>
+<option value="korea">Korean Conflict (1950 - 1955)</option>
+<option value="ww2">World War II (1941 - 1946)</option>
+<option value="gulf">Gulf War / Post-9/11 (1990 - Present)</option>
+<option value="peacetime">Peacetime Service Only</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="applicant-role">
+                Applicant Relationship
+              </label>
+<select class="w-full h-[52px] px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-colors outline-none" id="applicant-role">
+<option value="veteran">Living Senior Veteran (60+)</option>
+<option value="surviving_spouse">Surviving Spouse of Veteran</option>
+<option value="family_caregiver">Family Caregiver / Adult Child</option>
+<option value="caseworker">Caseworker / CVAC Advocate</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="va-disability">
+                VA Service-Connected Rating
+              </label>
+<select class="w-full h-[52px] px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-colors outline-none" id="va-disability">
+<option value="none">0% or Non-Service Connected</option>
+<option value="10-40">10% - 40% Service-Connected</option>
+<option value="50-60">50% - 60% Service-Connected</option>
+<option value="70-100">70% - 100% (High Priority Tier)</option>
+<option value="unknown">Not Rated / Unsure</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="adl-needs">
+                Daily Living Assistance (ADLs)
+              </label>
+<select class="w-full h-[52px] px-4 rounded-DEFAULT bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest transition-colors outline-none" id="adl-needs">
+<option value="2plus">Needs help with 2+ (Bathing, Dressing, Meals)</option>
+<option value="1">Needs help with 1 daily task</option>
+<option value="bedbound">Bedridden or Requires Memory Supervision</option>
+<option value="independent">Fully Independent at this time</option>
+</select>
+</div>
+</div>
+<div class="pt-2">
+<button class="w-full h-[52px] bg-primary text-on-primary font-label-lg text-label-lg rounded-full shadow-md hover:bg-primary-container transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined">analytics</span>
+<span class="">Generate Personalized Benefit Action Plan</span>
+</button>
+</div>
+</form>
+<div class="mt-space-md p-space-md rounded-xl bg-tertiary-fixed text-on-tertiary-fixed flex flex-col gap-2" id="result-box">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase font-bold text-on-tertiary-fixed-variant">Instant Assessment Result</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary text-on-tertiary text-xs font-bold">Tier 1: High Dual Probability</span>
+</div>
+<p class="font-headline-sm text-headline-sm font-bold">
+            Eligible for: VA Aid &amp; Attendance (~$2,300/mo) + IL Community Care (20 hrs/wk)
+          </p>
+<p class="font-body-sm text-body-sm text-on-tertiary-fixed-variant">
+            Because of wartime service and assistance with 2+ activities of daily living, the veteran qualifies for non-taxable VA pension top-ups alongside state home care providers.
+          </p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-space-xl w-full" id="cvac-liaison"><div class="bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/30 p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-lg"><div class="flex items-center gap-space-md"><img alt="Capt. Marcus Vance portrait" class="w-16 h-16 rounded-full object-cover shrink-0" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhNo88Gc-xYur56WPuII1s4K1m7dFxIvAbTDudLJwwG8OaQ1dKllFHzZCFdFiZIKur1eUeeH4N3LTG_NvOkYwEVtulCynFwt1053TC0JHkypZcg8DJU2qc3KXLGMHkTBc1Ag-zQjAtDdH3L1ZkHCmp4CBGjaB0nCDjVwAqvJVhcAla9eIQJg13nLryf42Szk7CmkodrVaJm2LrWAQkjmlBq_rL1DNL0YGVHM9ciQI"><div><div class="flex items-center gap-2"><h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Capt. Marcus Vance (Ret.)</h3><span class="px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container text-xs font-semibold">Accredited VSO</span></div><p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Sangamon County Veterans Assistance Commission • Sangamon County Complex, Rm 102</p><div class="flex items-center gap-4 text-xs font-label-sm text-label-sm mt-2"><span class="text-on-surface-variant">Mon–Fri: 8:00 AM – 4:30 PM</span><a class="text-primary font-bold hover:underline flex items-center gap-1" href="tel:2175353192"><span class="material-symbols-outlined text-xs">phone</span>(217) 535-3192</a></div></div></div><div class="flex items-center gap-3 shrink-0"><button class="bg-primary text-on-primary px-6 py-2.5 rounded-full font-label-md text-label-md font-semibold hover:bg-primary-container transition-colors flex items-center gap-2" type="button"><span class="material-symbols-outlined text-sm">send</span><span class="">Message Coordinator</span></button><button class="bg-surface-container text-secondary px-5 py-2.5 rounded-full font-label-md text-label-md font-semibold hover:bg-surface-container-high transition-colors" type="button">Change County</button></div></div></section>
+<section class="max-w-7xl mx-auto px-6 lg:px-12 py-space-xl mb-space-xl w-full">
+<div class="bg-gradient-to-r from-secondary-container via-surface-container-high to-tertiary-fixed p-space-xl rounded-2xl flex flex-col md:flex-row items-center justify-between gap-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-16 h-16 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-3xl">assignment_turned_in</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">Ready to Initiate Combined Paperwork?</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mt-1">
+            Download our pre-bundled package containing VA Form 21-2680 (Exam for Housebound Status) plus State of Illinois IL-4509 Caregiver Respite Application.
+          </p>
+</div>
+</div>
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="bg-primary text-on-primary px-8 py-3.5 rounded-full font-label-md text-label-md font-bold shadow-md hover:bg-primary-container transition-all flex items-center gap-2" type="button">
+<span class="material-symbols-outlined">download</span>
+<span class="">Download Integrated Packet (PDF)</span>
+</button>
+</div>
+</div>
+</section>
+</div>
+<script>
+  window.calculateVetBenefits = function() {
+    const era = document.getElementById('service-era').value;
+    const role = document.getElementById('applicant-role').value;
+    const adl = document.getElementById('adl-needs').value;
+    const resultBox = document.getElementById('result-box');
+
+    let tierTitle = "Tier 1: High Dual Probability";
+    let tierText = "Eligible for: VA Aid & Attendance (~$2,300/mo) + IL Community Care (20 hrs/wk)";
+    let explanation = "Because of wartime service and assistance with 2+ activities of daily living, the veteran qualifies for non-taxable VA pension top-ups alongside state home care providers.";
+
+    if (era === 'peacetime') {
+      tierTitle = "Tier 3: State Program Priority";
+      tierText = "Eligible for: Full IL Community Care Program (CCP) + County CVAC Relief";
+      explanation = "Peacetime service non-service-connected claims rely directly on Illinois State Community Care Program and County emergency emergency funds.";
+    } else if (role === 'surviving_spouse') {
+      tierTitle = "Tier 2: Surviving Spouse Entitlement";
+      tierText = "Eligible for: VA Surviving Spouse Pension (~$1,478/mo) + IL Act 4509 Respite";
+      explanation = "Surviving spouses of wartime veterans are protected from benefit loss when accessing state respite days and community companionship.";
+    } else if (adl === 'independent') {
+      tierTitle = "Preventative & Transportation Tier";
+      tierText = "Eligible for: Free VA Transit Passes + Illinois Senior Health Insurance Program (SHIP)";
+      explanation = "Veteran does not currently need daily in-home aides, but can access no-cost clinic transportation to Hines, Jesse Brown, or Marion VAMCs.";
+    }
+
+    resultBox.innerHTML = `
+      <div class="flex items-center justify-between">
+        <span class="font-label-sm text-label-sm uppercase font-bold text-on-tertiary-fixed-variant">Instant Assessment Result</span>
+        <span class="px-2 py-0.5 rounded-full bg-tertiary text-on-tertiary text-xs font-bold">${tierTitle}</span>
+      </div>
+      <p class="font-headline-sm text-headline-sm font-bold text-on-surface">${tierText}</p>
+      <p class="font-body-sm text-body-sm text-on-surface-variant">${explanation}</p>
+    `;
+    resultBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  };
+</script></main><footer class="w-full bg-surface-container-low text-on-surface mt-space-2xl"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-space-xl"><div class="grid grid-cols-1 md:grid-cols-4 gap-gutter-lg pb-space-lg mb-space-lg"><div class="md:col-span-1"><div class="flex items-center gap-space-sm mb-space-sm"><span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-secondary text-on-secondary font-bold text-xs">IL</span><span class="font-label-lg text-label-lg text-secondary">State of Illinois</span></div><p class="font-headline-sm text-headline-sm text-on-surface mb-space-xs">Department on Aging</p><p class="font-body-sm text-body-sm text-on-surface-variant">COMPASS: Caregiver Outreach, Modernization, Provider Alignment, and Support System.</p></div><div><p class="font-label-md text-label-md text-secondary mb-space-sm">Crisis &amp; Emergency Helpline</p><div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.03)] space-y-1 mb-space-sm"><p class="font-label-sm text-label-sm text-on-surface font-semibold">Senior HelpLine (Toll-Free 24/7)</p><a class="font-headline-sm text-headline-sm text-primary hover:underline font-bold block" href="tel:18002528966">1-800-252-8966</a><p class="font-body-sm text-body-sm text-on-surface-variant">TTY: 1-888-206-1327</p></div><div class="bg-surface-container-lowest p-space-sm rounded-lg shadow-[0_1px_4px_rgba(0,0,0,0.03)] space-y-1"><p class="font-label-sm text-label-sm text-on-surface font-semibold">Adult Protective Services</p><a class="font-label-md text-label-md text-error hover:underline block font-bold" href="tel:18668001409">1-866-800-1409</a></div></div><div><p class="font-label-md text-label-md text-secondary mb-space-sm">Statutory Support &amp; Acts</p><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">ILCS Act 4509: Caregiver Support Act</a></li><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">Illinois Aging Community Care Program</a></li><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">State Plan on Aging FY 2022-2025</a></li><li class=""><a class="hover:text-primary hover:underline" data-path="resources-and-statutes-act-4509" href="#">Respite Care Grant Standards</a></li></ul></div><div><p class="font-label-md text-label-md text-secondary mb-space-sm">Compliance &amp; Accessibility</p><ul class="space-y-space-xs font-body-sm text-body-sm text-on-surface-variant"><li class=""><a class="hover:text-primary hover:underline" href="#">State of Illinois Privacy Statement</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">Illinois Information Technology Accessibility (IITA)</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">ADA Grievance Procedure</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">Language Access Coordinator</a></li><li class=""><a class="hover:text-primary hover:underline" href="#">Freedom of Information Act (FOIA)</a></li></ul></div></div><div class="pt-space-md flex flex-col md:flex-row items-center justify-between gap-space-md text-on-surface-variant font-body-sm text-body-sm"><p class="">© 2025 State of Illinois Department on Aging. Authorized under Illinois Compiled Statutes (ILCS Act 4509).</p><div class="flex items-center gap-space-lg"><span class="flex items-center gap-1"><span class="material-symbols-outlined text-base text-primary">verified</span><span class="">Statutory Compliance Active</span></span><span class="">WCAG 2.1 AA Compliant</span></div></div></div></footer>
+
+</body></html>
